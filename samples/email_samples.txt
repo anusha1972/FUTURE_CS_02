@@ -1,0 +1,15 @@
+Email 1
+Subject: Urgent: Verify Your Account
+From: support@paypa1-security.com
+Link: http://paypa1-security.com/login
+Classification: Phishing
+
+Email 2
+Subject: Update Password
+From: admin@company-support.net
+Classification: Suspicious
+
+Email 3
+Subject: Meeting Reminder
+From: hr@company.com
+Classification: Safe
